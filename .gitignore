@@ -1,0 +1,4 @@
+vehicle_price_prediction.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
